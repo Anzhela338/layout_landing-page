@@ -1,0 +1,23 @@
+.icon {
+  display: block;
+  height: 24px;
+  width: 24px;
+  background-size: contain;
+
+  @include on-tablet {
+    width: 32px;
+    height: 32px;
+  }
+
+  &--phone {
+    background-image: url(../images/phone-number.png);
+  }
+
+  &--menu {
+    background-image: url(../images/icon-Burger-menu.png);
+  }
+
+  &--close {
+    background-image: url(../images/icon-close.png);
+  }
+}
